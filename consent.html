@@ -53,7 +53,21 @@ footer{border-top:1px solid var(--line);padding:1.6rem 0 3rem;color:var(--muted)
 a{color:var(--ink);text-decoration:none;box-shadow:inset 0 -1px 0 var(--ink)}
 a:hover{color:var(--accent);box-shadow:inset 0 -1px 0 var(--accent)}
 .small{font-size:.9rem;color:var(--muted)}
+.flow{margin:1.6rem 0 2rem;display:grid;gap:0}
+.node{border:1px solid var(--line);background:var(--panel);border-radius:4px;padding:.85rem 1rem;position:relative}
+.node.auto{border-color:var(--accent);border-left:4px solid var(--accent)}
+.node .tag{font:500 .68rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:.3rem}
+.node .strong{display:block;font-family:var(--display);font-size:1rem;letter-spacing:-.01em;margin-bottom:.15rem}
+.node p{margin:0;font-size:.94rem;max-width:none}
+.arrow{display:flex;align-items:center;gap:.6rem;padding:.35rem 0 .35rem 1.1rem;font:500 .72rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.arrow::before{content:"";width:1px;height:22px;background:var(--line)}
+.arrow::after{content:"▼";font-size:.6rem;color:var(--line);margin-left:-.55rem}
+.branch{border-left:2px solid var(--line);margin:.2rem 0 .4rem 1.6rem;padding:.1rem 0 .1rem .9rem}
+.branch .node{background:#fff;border-style:dashed}
+.branch .node .strong{font-size:.95rem;color:var(--soft)}
+
 .num{font-family:var(--mono);white-space:nowrap}
+.usage li{max-width:70ch}
 </style>
 </head>
 <body>
@@ -67,6 +81,20 @@ a:hover{color:var(--accent);box-shadow:inset 0 -1px 0 var(--accent)}
   <p class="lede">You called a contractor and nobody picked up, because the crew was on a job. A minute later a text arrived. This page explains that message, the consent behind it, and how to make it stop.</p>
 
   <h2>The flow, start to finish</h2>
+  <div class="flow" role="img" aria-label="Flow chart: a homeowner calls the contractor's published number; if the call is answered nothing is sent; if it is unanswered one text is sent within seconds; if the homeowner does not reply nothing further is sent; if they reply the contractor takes over. STOP suppresses the number.">
+    <div class="node"><span class="tag">1 · entry</span><span class="strong">Homeowner calls the contractor's published number</span><p>The number on their website, Google listing, truck or invoice. There is no other way into the program.</p></div>
+    <div class="arrow">answered?</div>
+    <div class="branch"><div class="node"><span class="tag">yes</span><span class="strong">Normal call — no text is sent</span><p>The program never runs. Nothing is stored about the caller.</p></div></div>
+    <div class="arrow">not answered</div>
+    <div class="node"><span class="tag">no · missed</span><span class="strong">One automated text within seconds</span><p>Names the business and the assistant, asks what the job is, and offers STOP. Sent once, never repeated.</p></div>
+    <div class="arrow">did they reply?</div>
+    <div class="branch"><div class="node"><span class="tag">no</span><span class="strong">Nothing further, ever</span><p>No follow-up, no reminder, no second attempt. The thread closes.</p></div></div>
+    <div class="arrow">they replied</div>
+    <div class="node auto"><span class="tag">yes</span><span class="strong">At most three questions, then a person</span><p>When, where, and a photo of the work. The contractor gets the thread and replies or calls back personally.</p></div>
+    <div class="arrow">any point</div>
+    <div class="node"><span class="tag">opt-out</span><span class="strong">STOP ends it permanently</span><p>The number goes on a suppression list that outranks any future call to that business.</p></div>
+  </div>
+
   <ol class="steps">
     <li><b>You call the contractor's number.</b> It is the number on their website, their Google listing, their truck or their invoice. That call is the beginning of consent: it is the only way into this program.</li>
     <li><b>Nobody answers.</b> Small contractors are the person on the ladder, under the sink, or on a roof. The call goes unanswered, not ignored.</li>
@@ -86,6 +114,19 @@ a:hover{color:var(--accent);box-shadow:inset 0 -1px 0 var(--accent)}
   <div class="msg"><b>If you reply</b>Got it — when would you like the work done, and roughly where is the property? Reply STOP to opt out.</div>
   <div class="msg"><b>If you text HELP</b>This is the text assistant for Dave's Painting. A real person replies about your job. Call (970) 444-8792 to reach us directly. Reply STOP to opt out.</div>
   <div class="msg"><b>If you text STOP</b>You've been unsubscribed and will receive no further texts. Message and data rates may apply.</div>
+
+  <h2>Usage statement</h2>
+  <p>What this number is for, in terms that can be checked rather than trusted.</p>
+  <ol class="usage">
+    <li><strong>One door in.</strong> A consumer enters this program only by calling the business's number. There is no sign-up form, no API, no import, no purchased list, and no way for a business to add a number by hand.</li>
+    <li><strong>Every message belongs to a call.</strong> A message can only be sent inside a thread opened by an inbound call, and each thread stores that call's timestamp next to every message — the record a reviewer or a consumer can ask for.</li>
+    <li><strong>No marketing, ever.</strong> No offers, promotions, discounts, newsletters, re-engagement, "we miss you", or seasonal blasts. The only content is the job the consumer called about.</li>
+    <li><strong>Capped and quiet.</strong> At most three automated questions and eight messages in a thread before a person takes over; nothing sent between 9:00 PM and 7:00 AM local time.</li>
+    <li><strong>No reply means no more.</strong> If the consumer does not answer the first text, the program sends nothing further — not that day, not that month.</li>
+    <li><strong>STOP is final.</strong> Opt-out is honoured immediately, confirmed once, and outranks any later call to that business.</li>
+    <li><strong>Numbers stay put.</strong> Consumer numbers and opt-in records are never sold, rented, or shared with another business, and never used for anyone else's messaging.</li>
+    <li><strong>A person answers.</strong> The assistant identifies itself as an assistant, never negotiates price, never claims to be the contractor, and never takes payment.</li>
+  </ol>
 
   <h2>The rules we hold ourselves to</h2>
   <table>
