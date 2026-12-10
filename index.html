@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rescue Desk text message program — terms and privacy</title>
+<meta name="description" content="How the Rescue Desk text message program works: who sends the messages, why you receive them, how to stop them, and how your phone number is handled.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ground:#EAE9E2; --panel:#F7F6EF; --ink:#1B1E19; --soft:#3A4038; --muted:#545A51;
+  --line:#C9C9BC; --accent:#A8341B;
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"Public Sans",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --step0:clamp(1rem,.96rem + .2vw,1.06rem);
+  --step2:clamp(1.55rem,1.3rem + 1vw,2.15rem);
+  --step3:clamp(2.2rem,1.4rem + 3vw,3.4rem);
+  --radius:4px;
+}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:var(--step0)/1.65 var(--body);-webkit-font-smoothing:antialiased}
+.wrap{max-width:820px;margin-inline:auto;padding-inline:clamp(1.25rem,4vw,2.5rem)}
+header{border-bottom:1px solid var(--line);padding:1.1rem 0}
+.mark{font-family:var(--display);font-weight:700;letter-spacing:-.035em;font-size:1.15rem;text-decoration:none;color:var(--ink)}
+.mark span{color:var(--accent)}
+main{padding:clamp(2.5rem,2rem + 3vw,4.5rem) 0 var(--gap,4rem)}
+.kicker{font:500 .72rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:.6rem;margin:0 0 1.1rem}
+.kicker::before{content:"";width:24px;height:1px;background:var(--ink);opacity:.55}
+h1{font-family:var(--display);font-weight:700;font-size:var(--step3);letter-spacing:-.03em;line-height:1.04;margin:0 0 1rem}
+h2{font-family:var(--display);font-weight:700;font-size:var(--step2);letter-spacing:-.025em;line-height:1.1;margin:2.6rem 0 .8rem}
+h3{font-family:var(--display);font-weight:600;font-size:1.1rem;letter-spacing:-.015em;margin:1.6rem 0 .4rem}
+p,li{max-width:66ch;text-wrap:pretty;color:var(--soft)}
+p{margin:0 0 1rem}
+ul{padding-left:1.1rem;margin:0 0 1rem}
+li{margin:.35rem 0}
+strong{color:var(--ink)}
+.lede{font-size:1.12rem;color:var(--ink)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.1rem,1rem + 1vw,1.6rem);margin:1.4rem 0}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+.msg{font:.98rem/1.5 var(--body);background:#fff;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);padding:.85rem 1rem;margin:.6rem 0}
+.msg b{font:500 .72rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:.4rem}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.95rem}
+th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:500 .72rem/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+td strong{white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:1.6rem 0 3rem;color:var(--muted);font-size:.9rem}
+a{color:var(--ink);text-decoration:none;box-shadow:inset 0 -1px 0 var(--ink)}
+a:hover{color:var(--accent);box-shadow:inset 0 -1px 0 var(--accent)}
+.small{font-size:.9rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap"><a class="mark" href="/">Zotiak<span>.</span>Ai</a></div>
+</header>
+
+<main class="wrap">
+  <p class="kicker">Text message program</p>
+  <h1>Rescue Desk text messages</h1>
+  <p class="lede">Rescue Desk is a text-message assistant for home-service contractors. It replies by text when a customer's call to a contractor is missed, so the customer does not have to call again or wait.</p>
+  <p>This page explains the program, why you may receive a message, how to stop messages, and what happens to your phone number. It applies to every message sent through a Rescue Desk number.</p>
+
+  <div class="card">
+    <h3 style="margin-top:0">The short version</h3>
+    <ul>
+      <li>You receive a message only because <strong>you called the contractor's number</strong> and the call was not answered.</li>
+      <li>Messages are about the job you called about. No marketing, no promotions, no lists.</li>
+      <li>Reply <strong>STOP</strong> to end all messages immediately. Reply <strong>HELP</strong> for help.</li>
+      <li>Message frequency varies with the conversation — typically 3 to 6 messages in total.</li>
+      <li>Message and data rates may apply.</li>
+    </ul>
+  </div>
+
+  <h2>Who sends the messages</h2>
+  <p>Messages are sent by <strong>Zotiak LLC</strong> (Rescue Desk) on behalf of the contractor you called. Every first message names that contractor and says it is their automated assistant, so you know who you are talking to. A real person at the contracting business replies after the first few questions.</p>
+
+  <h2>How you opted in</h2>
+  <p>The program has one opt-in: <strong>your own phone call to the contractor's published business number.</strong></p>
+  <ul>
+    <li>The number is published by the contractor — on their website, their Google listing, their truck, or their invoice.</li>
+    <li>You dial it. If the call is not answered, the system sends one text back within seconds, identifying the business and its assistant and asking what the job is.</li>
+    <li>There is no other way into the list. We do not buy numbers, scrape numbers, or message anyone who did not call the business first.</li>
+    <li>The inbound call is logged, with its timestamp, against every message thread as the record of that consent.</li>
+  </ul>
+
+  <h2>What a message looks like</h2>
+  <div class="msg"><b>First message, after a missed call</b>Hi, this is Alex, the assistant at Dave's Painting — sorry we missed your call. Dave and the crew are up a ladder right now. What can we help you with? Reply STOP to opt out.</div>
+  <div class="msg"><b>Follow-up, if you reply</b>Got it — when would you like the work done, and roughly where is the property? Reply STOP to opt out.</div>
+  <div class="msg"><b>If you reply HELP</b>Rescue Desk: a person at Dave's Painting will text or call you back shortly. Reply STOP to end messages, or call the shop directly.</div>
+
+  <h2>Message frequency and cost</h2>
+  <table>
+    <tr><th>Item</th><th>Detail</th></tr>
+    <tr><td><strong>Frequency</strong></td><td>Varies by conversation. Usually 3–6 messages, and never more than 8 without a person taking over.</td></tr>
+    <tr><td><strong>Quiet hours</strong></td><td>No messages are sent between 9:00 PM and 7:00 AM local time. A call in that window is texted back the next morning.</td></tr>
+    <tr><td><strong>Cost</strong></td><td>Rescue Desk does not charge you. Message and data rates from your mobile carrier may apply.</td></tr>
+    <tr><td><strong>Carriers</strong></td><td>Supported on major US carriers. Delivery is not guaranteed.</td></tr>
+  </table>
+
+  <h2>How to stop messages</h2>
+  <p>Reply <strong>STOP</strong> to any message. You will receive one confirmation and no further messages from that number. Reply <strong>START</strong> to resume, or call the contractor directly and ask them to remove your number.</p>
+  <p>Reply <strong>HELP</strong> at any time for help, or contact us at the address at the bottom of this page.</p>
+
+  <h2>Privacy</h2>
+  <p>We collect the minimum needed to answer your call: your mobile number, the messages you send, the time of your call, and the details you choose to share about the job (what you need, when, where, and any photos).</p>
+  <ul>
+    <li><strong>We do not sell your phone number or your messages.</strong> Ever.</li>
+    <li><strong>We do not share your mobile number or your consent to receive messages with any third party for their own marketing.</strong> This includes not sharing opt-in data with other businesses or lead generators.</li>
+    <li>Your messages and number are shared with the contractor you called, because they need them to do the job. They are processed by our messaging provider (Twilio) and stored on our servers in the United States.</li>
+    <li>Message content is retained for 24 months so the contractor can look up the job history, then deleted.</li>
+    <li>We may disclose information if the law requires it.</li>
+  </ul>
+  <p class="small">This program is not for emergency services. If you have a gas leak, fire, or medical emergency, call 911.</p>
+
+  <h2>Contact</h2>
+  <p>Zotiak LLC — Rescue Desk<br>
+  Email: <a href="mailto:support@zotiak.ai">support@zotiak.ai</a><br>
+  Web: <a href="https://zotiak.ai">zotiak.ai</a></p>
+  <p class="small">Last updated: December 10, 2026. If this policy changes, the date here changes with it.</p>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Zotiak LLC · <a href="/">zotiak.ai</a></div>
+</footer>
+</body>
+</html>
